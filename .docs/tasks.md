@@ -87,5 +87,5 @@ As fases devem ser ativadas uma por vez e na ordem apresentada. Dentro de cada f
 
 ### 12. Publicar a aplicação
 
-- [ ] Publicar a v1 em uma plataforma de hospedagem web e registrar o endereço no README.
+- [x] Publicar a v1 em uma plataforma de hospedagem web e registrar o endereço no README.
   - **Critério de aprovação:** a URL pública abre a aplicação e permite realizar uma busca real de cidade; o link publicado está presente e correto no `README.md`.
