@@ -40,33 +40,33 @@ As fases devem ser ativadas uma por vez e na ordem apresentada. Dentro de cada f
 
 ### 5. Implementar os estados e a renderização da interface
 
-- [ ] Criar `src/ui/render.ts` para apresentar os estados inicial, carregando, sucesso e não encontrado.
+- [x] Criar `src/ui/render.ts` para apresentar os estados inicial, carregando, sucesso e não encontrado.
   - **Critério de aprovação:** o estado inicial mostra 🔎 e “Busque uma cidade para ver o clima”; carregamento mostra spinner; erro mostra 🌫️ e a mensagem completa definida no PRD.
   - **Critério de aprovação:** sucesso apresenta cidade e país, data local, temperatura, dia/noite, condição do tempo, umidade, sensação térmica, probabilidade e volume de precipitação e vento, com unidades vindas da resposta.
   - **Critério de aprovação:** todos os valores e rótulos correspondem aos formatos especificados no PRD e o resultado anterior desaparece durante o carregamento.
 
 ### 6. Implementar a troca de tema
 
-- [ ] Criar `src/ui/theme.ts` para aplicar `data-theme="light"` ou `data-theme="dark"` no elemento raiz.
+- [x] Criar `src/ui/theme.ts` para aplicar `data-theme="light"` ou `data-theme="dark"` no elemento raiz.
   - **Critério de aprovação:** a aplicação inicia no tema claro; uma busca bem-sucedida aplica o tema claro para `is_day = 1` e escuro para `is_day = 0`; falhas não alteram o tema.
 
 ### 7. Construir o layout e os estilos responsivos
 
-- [ ] Implementar em `src/style.css` o layout, os temas e os estados visuais definidos no PRD.
+- [x] Implementar em `src/style.css` o layout, os temas e os estados visuais definidos no PRD.
   - **Critério de aprovação:** há busca centralizada no topo e card de até 800px com sidebar e área principal em grade 2×2; a tipografia, espaçamentos, bordas, cores e transição de tema seguem as especificações.
   - **Critério de aprovação:** abaixo de 600px a sidebar fica acima da área principal, a grade permanece em duas colunas e o card mantém 16px de margem; a tela funciona sem rolagem horizontal em viewport de 375px e em desktop.
   - **Critério de aprovação:** texto e fundo atingem contraste mínimo de 4,5:1 nos dois temas.
 
 ### 8. Integrar busca, serviço e interface
 
-- [ ] Implementar em `src/main.ts` a interação do formulário com `getWeatherByCity` e os componentes de UI.
+- [x] Implementar em `src/main.ts` a interação do formulário com `getWeatherByCity` e os componentes de UI.
   - **Critério de aprovação:** Enter e botão de busca iniciam a mesma operação; campo vazio ou composto apenas por espaços não faz requisição nem altera a tela.
   - **Critério de aprovação:** durante a busca o spinner aparece e o campo fica desabilitado; sucesso apresenta os dados e aplica o tema correto; qualquer falha apresenta o estado não encontrado.
   - **Critério de aprovação:** nenhuma chamada direta à API existe fora de `src/services/openmeteo.ts`.
 
 ### 9. Atender aos requisitos de acessibilidade
 
-- [ ] Adicionar os recursos de acessibilidade definidos no PRD à busca, aos estados e aos controles.
+- [x] Adicionar os recursos de acessibilidade definidos no PRD à busca, aos estados e aos controles.
   - **Critério de aprovação:** o campo tem `label` acessível (visível ou oculto), o botão tem `aria-label`, as mensagens de estado são anunciadas por uma região `aria-live="polite"` e campo e botão exibem foco visível.
 
 ## Fase 4 — Documentação, validação e publicação
