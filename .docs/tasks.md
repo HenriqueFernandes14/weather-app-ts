@@ -8,17 +8,17 @@ As fases devem ser ativadas uma por vez e na ordem apresentada. Dentro de cada f
 
 ### 1. Preparar a estrutura inicial
 
-- [ ] Remover o conteúdo de demonstração do template Vite (contador, logos e ícones que não serão usados) e preparar a estrutura de pastas definida no PRD.
+- [x] Remover o conteúdo de demonstração do template Vite (contador, logos e ícones que não serão usados) e preparar a estrutura de pastas definida no PRD.
   - **Critério de aprovação:** a aplicação inicia sem elementos de demonstração; existem os diretórios `src/services`, `src/types`, `src/utils` e `src/ui`; `npm run build` termina sem erros.
 
 ### 2. Definir os tipos do domínio
 
-- [ ] Criar `src/types/weather.ts` com as interfaces `City` e `CurrentWeather` conforme o PRD.
+- [x] Criar `src/types/weather.ts` com as interfaces `City` e `CurrentWeather` conforme o PRD.
   - **Critério de aprovação:** os tipos incluem todos os campos e tipos especificados no PRD, inclusive `units: Record<string, string>`, e podem ser importados sem erros de TypeScript.
 
 ### 3. Implementar o serviço Open-Meteo
 
-- [ ] Criar `src/services/openmeteo.ts` com `searchCity`, `fetchCurrentWeather` e `getWeatherByCity`.
+- [x] Criar `src/services/openmeteo.ts` com `searchCity`, `fetchCurrentWeather` e `getWeatherByCity`.
   - **Critério de aprovação:** somente esse módulo faz requisições à API; os endpoints, parâmetros, idioma, timezone e codificação do nome seguem o PRD; a busca encadeia geocoding e clima usando apenas o primeiro resultado.
   - **Critério de aprovação:** parâmetros ausentes ou inválidos, resultado de geocoding vazio, HTTP não 2xx, erro de rede, resposta inválida ou ausência de qualquer campo obrigatório do clima resultam em `null`, sem lançar erro para a interface.
   - **Critério de aprovação:** os dados retornados são mapeados para os tipos `City` e `CurrentWeather`, incluindo as unidades de `current_units`.
