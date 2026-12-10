@@ -1,4 +1,4 @@
-export type City = {
+export interface City {
   name: string
   latitude: number
   longitude: number
@@ -6,7 +6,7 @@ export type City = {
   timezone: string
 }
 
-export type CurrentWeather = {
+export interface CurrentWeather {
   time: string
   isDay: boolean
   temperature: number

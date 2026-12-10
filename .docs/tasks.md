@@ -29,7 +29,7 @@ As fases devem ser ativadas uma por vez e na ordem apresentada. Dentro de cada f
 
 ### 4. Criar utilitários de clima e formatação
 
-- [ ] Implementar `src/utils/weatherCodes.ts`, `src/utils/wind.ts` e `src/utils/format.ts`.
+- [x] Implementar `src/utils/weatherCodes.ts`, `src/utils/wind.ts` e `src/utils/format.ts`.
   - **Critério de aprovação:** os códigos WMO da tabela do PRD retornam a descrição e o emoji correspondentes; códigos desconhecidos retornam “Condição desconhecida” e ❓; à noite, os emojis dos códigos 0, 1 e 2 seguem as exceções descritas.
   - **Critério de aprovação:** a direção do vento é convertida para as 16 direções cardeais com o cálculo do PRD (incluindo 106° → ESE).
   - **Critério de aprovação:** data e números são formatados em português; a data usa o horário local recebido da cidade e os valores respeitam as casas decimais indicadas no PRD.
