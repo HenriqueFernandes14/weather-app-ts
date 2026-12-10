@@ -75,12 +75,12 @@ As fases devem ser ativadas uma por vez e na ordem apresentada. Dentro de cada f
 
 ### 10. Documentar o projeto
 
-- [ ] Criar ou atualizar o `README.md` com a descrição do app, instruções para executar localmente, uso da API e link para o PRD.
+- [x] Criar ou atualizar o `README.md` com a descrição do app, instruções para executar localmente, uso da API e link para o PRD.
   - **Critério de aprovação:** uma pessoa consegue instalar dependências e iniciar o projeto seguindo o README; o documento referencia o PRD.
 
 ### 11. Validar o fluxo completo da v1
 
-- [ ] Executar a validação manual dos fluxos e requisitos de aceite do PRD.
+- [x] Executar a validação manual dos fluxos e requisitos de aceite do PRD.
   - **Critério de aprovação:** “São Paulo” funciona via Enter e via botão; “Lisboa” exibe o código de país correto; um nome inexistente apresenta a mensagem de erro; o campo vazio não altera a tela; carregamento, dados exibidos e temas se comportam como especificado.
   - **Critério de aprovação:** com a rede indisponível, a mensagem de erro aparece e a página continua utilizável; a validação não identifica erros no console que quebrem a aplicação.
   - **Critério de aprovação:** `npm run build` termina sem erros de TypeScript e o layout é conferido em viewport de 375px e em desktop.
