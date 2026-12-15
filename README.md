@@ -1,51 +1,91 @@
-# App de Clima
+# Weather App
 
-Aplicação web em TypeScript para consultar o clima atual de cidades em todo o mundo. A interface mostra temperatura, condição do tempo, umidade, sensação térmica, precipitação e vento, além de alternar entre os temas claro e escuro conforme o horário local.
+A simple, fast weather app built with **TypeScript** and **Vite**. Search for any city in the world and instantly see its current weather conditions, powered by the free [Open-Meteo API](https://open-meteo.com/).
 
-## Publicação
+🔗 **Live demo:** (https://henriquefernandes14.github.io/weather-app-ts/)
 
-O app está publicado em:
+![Weather App screenshot](./docs/screenshot.png)
 
-**https://henriquefernandes14.github.io/weather-app-ts/**
+## Features
 
-## Executar localmente
+- Search any city worldwide by pressing **Enter** or clicking the search button
+- Current temperature, "feels like" temperature, humidity, wind speed and direction, and chance of precipitation
+- Weather condition description based on the weather code
+- Automatic **light/dark theme** depending on whether it is day or night in the searched city
+- Loading state while data is being fetched
+- Empty state before the first search and when no city is found
+- Responsive layout
 
-Pré-requisitos:
+## Tech Stack
 
-- Node.js 20 ou superior
-- npm
+- [TypeScript](https://www.typescriptlang.org/): static typing across the whole project
+- [Vite](https://vite.dev/): dev server and build tool
+- Vanilla JS/DOM: no UI framework, to practice the fundamentals
+- [Open-Meteo](https://open-meteo.com/): Geocoding and Forecast APIs (no API key required)
+
+## Getting Started
+
+### Prerequisites
+
+- [Node.js](https://nodejs.org/) 20.19+ (or 22.12+)
+
+### Run locally
 
 ```bash
+# Clone the repository
+git clone https://github.com/YOUR-USERNAME/weather-app-ts.git
+cd weather-app-ts
+
+# Install dependencies
 npm install
+
+# Start the dev server
 npm run dev
 ```
 
-Acesse o endereço informado pelo Vite no terminal, normalmente `http://localhost:5173`.
+### Other scripts
 
-Para gerar e visualizar uma versão de produção:
+| Command           | Description                             |
+| ----------------- | --------------------------------------- |
+| `npm run dev`     | Starts the development server           |
+| `npm run build`   | Type-checks and builds for production   |
+| `npm run preview` | Previews the production build locally   |
 
-```bash
-npm run build
-npm run preview
+## How It Works
+
+1. The user types a city name.
+2. The app calls the Open-Meteo **Geocoding API** to get the city's coordinates and timezone.
+3. Using those coordinates, it calls the **Forecast API** to get the current weather.
+4. The result is rendered in the UI. If any step fails, the user sees a "nothing found" state.
+
+All API calls live in a dedicated service module, so the rest of the app never talks to the API directly.
+
+## Project Structure
+
+```
+src/
+├── services/   # API calls (Open-Meteo)
+├── types/      # TypeScript types and interfaces
+├── utils/      # Helper functions
+├── ui/         # DOM rendering
+├── main.ts     # App entry point
+└── style.css   # Styles
 ```
 
-## Uso
+## Roadmap
 
-1. Digite o nome de uma cidade no campo de busca.
-2. Confirme com Enter ou clicando no botão de lupa.
-3. Os dados do clima atual são exibidos em um card responsivo.
+- [ ] Multi-day forecast
+- [ ] Geolocation ("use my location")
+- [ ] Favorite cities
+- [ ] City autocomplete
+- [ ] °C / °F toggle
+- [ ] Automated tests
 
-Uma cidade inexistente, falha de rede ou resposta incompleta da API mostra a mensagem de cidade não encontrada.
+## Author
 
-## API
+**Henrique Nilton**
+[LinkedIn](https://www.linkedin.com/in/henriquenilton)
 
-A aplicação utiliza a API pública da Open-Meteo:
+## Acknowledgments
 
-- Geocodificação: `https://geocoding-api.open-meteo.com/v1/search`
-- Previsão atual: `https://api.open-meteo.com/v1/forecast`
-
-Todas as requisições estão centralizadas em `src/services/openmeteo.ts`. O serviço usa o primeiro resultado da busca geográfica e considera obrigatórios os campos utilizados pela interface.
-
-## Documentação
-
-O comportamento, os dados, os estados visuais e os critérios de aceite estão definidos no [PRD — App de Clima](.docs/PRD%20%E2%80%94%20App%20de%20Clima.md).
+Weather data provided by [Open-Meteo](https://open-meteo.com/).
