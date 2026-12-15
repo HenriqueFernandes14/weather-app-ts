@@ -4,7 +4,7 @@ A simple, fast weather app built with **TypeScript** and **Vite**. Search for an
 
 🔗 **Live demo:** (https://henriquefernandes14.github.io/weather-app-ts/)
 
-![Weather App screenshot](./docs/screenshot.png)
+![Weather App screenshot](.docs/screenshot.png)
 
 ## Features
 
